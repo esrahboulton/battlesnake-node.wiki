@@ -10,7 +10,7 @@
 - [ ] 6. Install lowdash
 - [ ] 7. Install nodemon
 - [ ] 8. Look into move error after deploy
-- [ ] 9. Update node snake from starter snake from [here](https://github.com/battlesnakeio/starter-snake-node)
+- [ ] 9. Update node snake from [starter snake](https://github.com/battlesnakeio/starter-snake-node)
 - [ ] 10. Un-fork our repo
 - [ ] 11. Update readme
 - [ ] 12. Look into local game server
