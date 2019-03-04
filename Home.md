@@ -17,3 +17,4 @@
 - [ ] 13. Better snake colour, design, and name
 - [ ] 14. Add better error logging
 - [ ] 15. Add basic move logic for timeout and errors
+- [ ] 16. Fix board indexing to match game board
