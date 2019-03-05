@@ -18,3 +18,4 @@
 - [ ] 14. Add better error logging
 - [ ] 15. Add basic move logic for timeout and errors
 - [ ] 16. Fix board indexing to match game board
+- [ ] 17. Update A* to use sets instead of arrays (flatten 2D array)
